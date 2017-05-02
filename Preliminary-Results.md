@@ -1,1 +1,1 @@
-Please find the preliminary results at https://github.com/ASU-CompMethodsPhysics-PHY494/final-2017-wasp_analyzer/tree/master/Work.
+Please find the preliminary results at https://github.com/ASU-CompMethodsPhysics-PHY494/final-2017-wasp_analyzer/tree/master/Work where we have simulations such as r_of_100.png, and r_of_1000.png.
